@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>What I'm building</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Skin Twin, a skincare routine and price app. Azm, an iPhone app for quitting smoking and vaping. Camel Farm, a Roblox game. By usamaTSD2.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:dark;--deep:#06201d;--deep2:#0c342e;--mint:#33e6a8;--pale:#e9f5f0;--soft:#a9c6bd;--sand:#f7d692;--sand2:#e9b866;--sea:#29b8c4;--sky:#bdeef0;--brown:#4a2a12}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--deep);color:var(--pale);font:17px/1.55 "IBM Plex Sans Arabic","Segoe UI",sans-serif;overflow-x:clip}
+.in{max-width:1180px;margin:auto;padding-inline:max(5vw,18px)}
+header{padding-block:22px}
+header .in{display:flex;flex-wrap:wrap;gap:4px 20px;justify-content:space-between;align-items:baseline}
+h1{font-size:19px;margin:0;font-weight:700}
+a{color:inherit;text-underline-offset:4px;display:inline-block;padding-block:8px}
+a:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+h2{font-size:clamp(40px,6vw,64px);line-height:1.1;margin:0 0 14px;font-weight:700}
+p{margin:0 0 16px;max-width:36em}
+.lede{font-size:clamp(20px,2.4vw,25px);line-height:1.35}
+ul{margin:0 0 22px;padding:0;list-style:none}
+li{padding:11px 0;border-top:1px solid #ffffff24;max-width:34em}
+.azm{background:radial-gradient(120% 90% at 85% 0,#14594b 0,var(--deep2) 45%,var(--deep) 100%);padding-top:clamp(28px,5vw,64px)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.ph{display:block;width:100%;height:auto;border-radius:12.5%/5.8%;border:clamp(4px,.55vw,7px) solid #0b0f0e;outline:1px solid #ffffff3a;background:#06201d}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.pair .ph:last-child{margin-top:48px}
+.note{color:var(--soft);font-size:15px}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.5vw,32px);padding-block:clamp(40px,6vw,76px)}
+figure{margin:0}
+.four figcaption{margin-top:14px;font-size:16px;line-height:1.4}
+.camel{background:var(--sand);color:var(--brown);font-family:"Baloo Bhaijaan 2","IBM Plex Sans Arabic",sans-serif;font-weight:600;font-size:18px}
+.isle,.shelf{display:block;width:100%;height:auto}.isle{background:var(--sky)}
+.txt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(24px,5vw,72px);padding-block:clamp(24px,4vw,52px) clamp(36px,5vw,64px)}
+.camel h2 span{white-space:nowrap}
+.camel li{border-color:#4a2a1233}
+.camel .note{color:#6b4321}
+.skin{background:#f7d5cf;color:#54152f;font-weight:500}
+.skin .shelf{background:#f2beb8}
+.skin li{border-color:#54152f33}
+.skin .note{color:#7a3a50}
+footer{padding-block:26px;color:var(--soft)}
+footer .in{display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between;align-items:center}
+@media(max-width:760px){
+ .hero,.txt{grid-template-columns:minmax(0,1fr)}
+ .four{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 16px}
+}
+</style>
+</head>
+<body>
+<header><div class="in"><h1>What I'm building</h1><a href="https://github.com/usamaTSD2">github.com/usamaTSD2</a></div></header>
+<main>
+<section class="skin" id="skin-twin">
+ <div class="in txt">
+  <div>
+   <h2>Skin Twin</h2>
+   <p class="lede">A skincare app about two questions: what goes in your routine, and where each product costs least.</p>
+   <p class="note">The picture is a drawing, not a screenshot.</p>
+  </div>
+  <ul>
+   <li>The idea is a routine of four steps: cleanse, treat, moisturise and protect.</li>
+   <li>Every step is meant to be swappable, so the routine fits you.</li>
+   <li>The plan is to show prices side by side, from stores picked out of a ranking of 24.</li>
+   <li>It's about routines and prices, never diagnosis.</li>
+  </ul>
+ </div>
+ <svg class="shelf" id="shelf" role="img" aria-label="Drawing of a shelf with four skincare products, one for each step of a routine: cleanse, treat, moisturise and protect."></svg>
+</section>
+
+<section class="azm" id="azm"><div class="in">
+ <div class="hero">
+  <div>
+   <h2><span lang="ar" dir="rtl">عزم</span> (Azm)</h2>
+   <p class="lede">An iPhone app that helps people quit smoking or vaping, written in Gulf Arabic.</p>
+   <ul>
+    <li>A short quiz turns into a 21-day plan built around your habit.</li>
+    <li>A panic button takes you through a craving in three minutes.</li>
+    <li>If you slip, your progress isn't wiped.</li>
+    <li>Everything stays on the phone, with no account and no ads.</li>
+   </ul>
+   <p class="note">Native SwiftUI, with 539 automated tests. The screens show sample data.</p>
+  </div>
+  <div class="pair">
+   <img class="ph" src="img/azm-today-day5.webp" width="620" height="1347" alt="Azm's Today screen on day 5: five smoke-free days, money saved, the day's task and a red panic button.">
+   <img class="ph" src="img/azm-panic-breathing.webp" width="620" height="1347" alt="Azm's panic screen: a green breathing circle with a countdown at 2:40.">
+  </div>
+ </div>
+ <div class="four">
+  <figure><img class="ph" loading="lazy" src="img/azm-summary.webp" width="620" height="1347" alt="Plan summary with the yearly saving and a 21-day grid."><figcaption>The quiz ends in a plan and what you'd save in a year.</figcaption></figure>
+  <figure><img class="ph" loading="lazy" src="img/azm-program.webp" width="620" height="1347" alt="The list of program days, with the first five ticked."><figcaption>Each of the 21 days has one small task.</figcaption></figure>
+  <figure><img class="ph" loading="lazy" src="img/azm-night-plan.webp" width="620" height="1347" alt="Night plan with three choices for an evening out."><figcaption>A plan for nights out with friends who smoke.</figcaption></figure>
+  <figure><img class="ph" loading="lazy" src="img/azm-progress.webp" width="620" height="1347" alt="Progress screen with money saved, records and a cravings chart."><figcaption>Money saved, best run and cravings beaten.</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="camel" id="camel-farm">
+ <svg class="isle" id="isle" role="img" aria-label="Drawing of a desert island with six toy camels, one for each rarity from Common to Secret."></svg>
+ <div class="in txt">
+  <div>
+   <h2>Camel Farm <span lang="ar" dir="rtl">مراح الجمال</span></h2>
+   <p class="lede">A Roblox game about raising camels on a small desert island.</p>
+   <p class="note">The picture is a drawing of the six rarities, not a screenshot.</p>
+  </div>
+  <ul>
+   <li>Camels give milk. You carry it to the market, sell it and pay for the next birth.</li>
+   <li>Every birth rolls one of six rarities, up to the golden Secret camel.</li>
+   <li>Three matching camels merge into a stronger one.</li>
+   <li>Up to six players share an island, each with a farm of their own.</li>
+  </ul>
+ </div>
+</section>
+
+</main>
+<footer><div class="in"><span>The code is private.</span><a href="https://github.com/usamaTSD2">github.com/usamaTSD2</a></div></footer>
+<script>
+{
+const T=[["Common","شائع","#c98a54","#9aa0a6"],["Uncommon","غير شائع","#d9a05f","#3fae49"],["Rare","نادر","#efdcb4","#2f7de1"],["Epic","ملحمي","#3b3340","#9a4be0"],["Mythic","خرافي","#ffffff","#25c7e6"],["Secret","الشيخة","#f7b500","#ffcf33"]];
+const el=document.getElementById("isle");
+const camel=(c,g,top)=>`<g>
+<path d="M-40 -8v44M-20 -4v42M18 -4v42M36 -8v44" stroke="${c}" stroke-width="13" stroke-linecap="round"/>
+<path d="M-40 -8v44M36 -8v44" stroke="#0002" stroke-width="13" stroke-linecap="round"/>
+<path d="M-52 -14C-54 -40 -34 -44 -26 -46C-18 -76 12 -76 20 -46C34 -44 42 -46 46 -62L50 -84C52 -106 80 -108 90 -94C98 -84 90 -72 74 -74C70 -40 66 -4 34 2C10 8 -20 8 -38 2C-48 -2 -52 -8 -52 -14Z" fill="${c}"/>
+<path d="M-52 -14C-48 -2 -20 0 10 -2C44 -4 60 -24 66 -48C64 -14 52 2 34 4C10 9 -20 9 -38 3C-48 -1 -52 -8 -52 -14Z" fill="#0002"/>
+<path d="M-24 -48C-10 -40 8 -40 18 -48L24 -14C8 -6 -14 -6 -28 -14Z" fill="${g}"/><path d="M-26 -30C-10 -22 8 -22 21 -30" stroke="#fff9" stroke-width="4" fill="none"/>
+<path d="M56 -99L54 -88M56 -99l-5 -7" stroke="${c}" stroke-width="7" stroke-linecap="round"/>
+<path d="M77 -102L76 -74" stroke="${g}" stroke-width="5"/>
+<circle cx="66" cy="-90" r="5.5" fill="#24160c"/><circle cx="68" cy="-92" r="1.8" fill="#fff"/>
+<path d="M-51 -18q-10 8 -8 22" stroke="${c}" stroke-width="6" fill="none" stroke-linecap="round"/>
+${top?`<path d="M54 -101l3 -20 9 10 8 -14 8 14 10 -10 1 21Z" fill="#ffd84a" stroke="#b97a00" stroke-width="2"/>`:""}</g>`;
+const palm=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 0C4 -40 0 -70 10 -110" stroke="#8a5a2b" stroke-width="14" fill="none" stroke-linecap="round"/>${[[-70,-96],[-52,-140],[4,-166],[62,-146],[84,-98]].map(([a,b])=>`<path d="M10 -112Q${(a+10)/2} ${b-22} ${a} ${b+14}Q${(a+10)/2+4} ${b+8} 10 -112Z" fill="#2f9e55"/>`).join("")}</g>`;
+const draw=()=>{
+ const n=el.parentNode.clientWidth<760,W=n?400:1200,H=n?850:436;
+ el.setAttribute("viewBox",`0 0 ${W} ${H}`);
+ const sea=n?96:130;
+ let s=`<circle cx="${W*.86}" cy="${n?46:62}" r="${n?24:36}" fill="#fff3b8"/><path d="M0 ${sea}H${W}V${H}H0Z" fill="#29b8c4"/><path d="M0 ${sea+14}H${W}" stroke="#fff6" stroke-width="3" stroke-dasharray="60 90"/>`;
+ s+=n?`<path d="M-20 ${sea+72}C60 ${sea+18} 330 ${sea+14} 430 ${sea+66}V${H}H-20Z" fill="#fff"/><path d="M-20 ${sea+84}C60 ${sea+30} 330 ${sea+26} 430 ${sea+78}V${H}H-20Z" fill="#f7d692"/>`
+ :`<path d="M-20 290C160 170 420 176 600 176S1060 166 1220 280V436H-20Z" fill="#fff"/><path d="M-20 304C160 184 420 190 600 190S1060 180 1220 294V436H-20Z" fill="#f7d692"/>`;
+ s+=n?palm(40,196,.6)+palm(352,190,.55):palm(66,300,1)+palm(1146,292,.9)+palm(600,206,.55);
+ T.forEach(([e,a,c,g],i)=>{
+  const x=n?(i%2?292:104):130+i*188,y=n?280+Math.floor(i/2)*215:326,k=(n?.78:.92)*(1+i*.035);
+  s+=`<ellipse cx="${x}" cy="${y+9}" rx="78" ry="21" fill="#0002"/><ellipse cx="${x}" cy="${y}" rx="78" ry="20" fill="${g}"/><ellipse cx="${x}" cy="${y-3}" rx="66" ry="15" fill="#fff5"/>`;
+  if(i>3)s+=`<path d="M${x-78} ${y}L${x-48} ${y-(n?132:170)}H${x+48}L${x+78} ${y}Z" fill="${g}" opacity=".28"/>`;
+  s+=`<g transform="translate(${x-8*k} ${y-42*k}) scale(${k})">${camel(c,g,i==5)}</g><text x="${x}" y="${y+50}" text-anchor="middle" font-size="25" font-weight="700" fill="#4a2a12">${a}</text><text x="${x}" y="${y+76}" text-anchor="middle" font-size="16" font-weight="600" fill="#6b4321">${e}</text>`;
+ });
+ el.innerHTML=s;
+};
+draw();
+const sh=document.getElementById("shelf");
+const P=[["Cleanse","#7cc3b8","#4f9c90",(c,d)=>`<path d="M-44 0V-120Q-44 -142 -22 -142H22Q44 -142 44 -120V0Z" fill="${c}"/><path d="M14 -142H22Q44 -142 44 -120V0H14Z" fill="${d}"/><rect x="-15" y="-160" width="30" height="20" fill="#fff"/><path d="M-7 -178H7V-158H-7ZM-46 -190H16Q22 -190 22 -184V-178H-30Q-38 -178 -38 -168H-46Z" fill="#54152f"/>`],
+["Treat","#c98a4a","#a66a2e",(c,d)=>`<path d="M-34 0V-88Q-34 -106 -16 -106H16Q34 -106 34 -88V0Z" fill="${c}"/><path d="M12 -106H16Q34 -106 34 -88V0H12Z" fill="${d}"/><rect x="-17" y="-128" width="34" height="24" rx="3" fill="#54152f"/><path d="M-10 -128V-154Q-10 -168 0 -168T10 -154V-128Z" fill="#f2efe9"/>`],
+["Moisturise","#ffffff","#e4dcdf",(c,d)=>`<path d="M-62 -8V-62H62V-8Q62 0 54 0H-54Q-62 0 -62 -8Z" fill="${c}"/><path d="M34 -62H62V-8Q62 0 54 0H34Z" fill="${d}"/><path d="M-66 -62V-86Q-66 -92 -60 -92H60Q66 -92 66 -86V-62Z" fill="#d6496e"/>`],
+["Protect","#ffc94d","#e6a826",(c,d)=>`<path d="M-26 -30L-42 -168H42L26 -30Z" fill="${c}"/><path d="M12 -30L18 -168H42L26 -30Z" fill="${d}"/><rect x="-44" y="-176" width="88" height="12" rx="3" fill="${d}"/><path d="M-29 -32H29V-6Q29 0 23 0H-23Q-29 0 -29 -6Z" fill="#54152f"/>`]];
+const B=[[70,46,58],[52,64,40],[44,60,72],[66,38,54]];
+const shelf=()=>{
+ const n=sh.parentNode.clientWidth<760,W=n?400:1200,H=n?640:400;let s="";
+ sh.setAttribute("viewBox",`0 0 ${W} ${H}`);
+ const rows=n?[270,560]:[300];
+ rows.forEach(y=>s+=`<rect x="0" y="${y}" width="${W}" height="16" fill="#b4566c"/><rect x="0" y="${y+16}" width="${W}" height="10" fill="#0001"/>`);
+ P.forEach(([t,c,d,f],i)=>{
+  const k=n?.86:1.12,x=n?(i%2?296:96):190+i*273,y=n?rows[i>>1]:300,m=Math.min(...B[i]);
+  s+=`<ellipse cx="${x}" cy="${y}" rx="${62*k}" ry="5" fill="#0002"/><g transform="translate(${x-(n?20:36)-(i==2?14:0)} ${y}) scale(${k})">${f(c,d)}</g>`;
+  s+=`<g transform="translate(${x+(n?40:54)} ${y-(n?118:128)})"><rect x="0" y="0" width="${n?56:88}" height="66" rx="9" fill="#fff"/>${B[i].map((b,j)=>`<rect x="9" y="${11+j*17}" width="${b*(n?.52:.92)}" height="10" rx="5" fill="${b==m?"#d6496e":"#e6c3c8"}"/>`).join("")}</g>`;
+  s+=`<text x="${x}" y="${y+(n?52:64)}" text-anchor="middle" font-size="${n?18:23}" font-weight="700" fill="#54152f">${t}</text>`;
+ });
+ sh.innerHTML=s;
+};
+shelf();
+const rs=new ResizeObserver(shelf);rs.observe(sh.parentNode);
+const ro=new ResizeObserver(draw);ro.observe(el.parentNode);
+}
+</script>
+</body>
+</html>
